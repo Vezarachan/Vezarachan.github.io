@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-10-24",
+    "name": "La Sportiva Chiemgau Trail Run",
+    "short": "Chiemgau 25K",
+    "country": "GER",
+    "flag": "🇩🇪",
+    "category": "Half Marathon",
+    "distance": "25 km",
+    "elevation": "1493 m+",
+    "time": "3:52:25",
+    "score": 394,
+    "lat": 47.7557,
+    "lng": 12.4615
+  },
+  {
     "date": "2026-07-18",
     "name": "Eiger Ultra Trail",
     "short": "Eiger 101",
