@@ -1,5 +1,30 @@
 [
   {
+    "year": 2026,
+    "type": "journal",
+    "featured": true,
+    "title": "Toward Self-Evolving Geospatial Algorithms: An LLM-Driven Framework with a Case Study on Spatial Regime Discovery",
+    "authors": "Xiayin Lou, Peng Luo, Liqiu Meng",
+    "venue": "Annals of the American Association of Geographers (Accepted)",
+    "tags": ["LLM", "GeoAI", "Algorithm Discovery"],
+    "url": "https://arxiv.org/abs/2611.11669",
+    "pdf": "https://arxiv.org/pdf/2611.11669",
+    "code": "",
+    "demo": "https://peng-luo.com/sega/"
+  },
+  {
+    "year": 2026,
+    "type": "conference",
+    "featured": true,
+    "title": "The Cartographer as Auditor: From Invisible Uncertainty to Reliable Spatial Knowledge",
+    "authors": "Peng Luo, Xiayin Lou",
+    "venue": "CaGIS 2026 (Vision Paper), St. Louis, MO",
+    "tags": ["Cartography", "Uncertainty", "Vision"],
+    "url": "https://cartogis.org/conferences/cagis2026/program/",
+    "pdf": "",
+    "code": ""
+  },
+  {
     "year": 2025,
     "type": "journal",
     "featured": true,
@@ -51,11 +76,11 @@
   },
   {
     "year": 2025,
-    "type": "under-review",
+    "type": "technical-report",
     "featured": true,
     "title": "GeoEvolve: Automating Geospatial Model Discovery via Multi-Agent Large Language Models",
     "authors": "Peng Luo, Xiayin Lou, Yu Zheng, Zhuo Zheng, Stefano Ermon",
-    "venue": "International Conference on Learning Representations (ICLR 2026), under review",
+    "venue": "arXiv preprint",
     "tags": ["LLM", "GeoAI", "Automation"],
     "url": "https://arxiv.org/abs/2509.21593",
     "pdf": "https://arxiv.org/pdf/2509.21593",
