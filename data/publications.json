@@ -38,15 +38,27 @@
     "code": ""
   },
   {
+    "year": 2026,
+    "type": "under-review",
+    "featured": true,
+    "title": "Weighted Bayesian Conformal Prediction",
+    "authors": "Xiayin Lou, Peng Luo",
+    "venue": "arXiv preprint, under review",
+    "tags": ["Conformal Prediction", "Bayesian", "Uncertainty"],
+    "url": "https://arxiv.org/abs/2604.06464",
+    "pdf": "https://arxiv.org/pdf/2604.06464",
+    "code": ""
+  },
+  {
     "year": 2025,
-    "type": "technical-report",
+    "type": "under-review",
     "featured": true,
     "title": "GeoEvolve: Automating Geospatial Model Discovery via Multi-Agent Large Language Models",
     "authors": "Peng Luo, Xiayin Lou, Yu Zheng, Zhuo Zheng, Stefano Ermon",
-    "venue": "arXiv preprint",
+    "venue": "International Conference on Learning Representations (ICLR 2026), under review",
     "tags": ["LLM", "GeoAI", "Automation"],
-    "url": "https://arxiv.org/pdf/2509.21593",
-    "pdf": "",
+    "url": "https://arxiv.org/abs/2509.21593",
+    "pdf": "https://arxiv.org/pdf/2509.21593",
     "code": "",
     "demo": "https://vezarachan.github.io/GeoEvolveWeb/"
   },
