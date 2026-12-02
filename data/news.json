@@ -1,30 +1,58 @@
 [
   {
+    "date": "Nov 2026",
+    "content": "Excited to share that our paper",
+    "link_text": "Toward Self-Evolving Geospatial Algorithms: An LLM-Driven Framework with a Case Study on Spatial Regime Discovery",
+    "link_url": "https://arxiv.org/abs/2611.11669",
+    "suffix": " has been accepted at Annals of the American Association of Geographers!"
+  },
+  {
+    "date": "Oct 2026",
+    "content": "Started a visiting research stay at the Department of Geoinformatics,",
+    "link_text": "University of Salzburg",
+    "link_url": "https://www.plus.ac.at/geoinformatik/",
+    "suffix": ", hosted by Johannes Scholz (Oct–Dec 2026)."
+  },
+  {
+    "date": "Sep 2026",
+    "content": "Presented our vision paper",
+    "link_text": "The Cartographer as Auditor: From Invisible Uncertainty to Reliable Spatial Knowledge",
+    "link_url": "https://cartogis.org/conferences/cagis2026/program/",
+    "suffix": " at CaGIS 2026 in St. Louis, MO."
+  },
+  {
+    "date": "Jun 2026",
+    "content": "Gave an oral presentation on GeoXCP at the",
+    "link_text": "1st International Conference on Geospatial Artificial Intelligence (GeoAI 2026)",
+    "link_url": "https://geoaiconference.org/",
+    "suffix": " in Ghent, Belgium."
+  },
+  {
     "date": "Dec 2025",
     "content": "How can we build more reliable and trustworthy spatial intelligence? Happy to share our short paper",
     "link_text": "Towards the Uncertainty-aware Geospatial Artificial Intelligence",
-    "link_url": "#",
+    "link_url": "https://dl.acm.org/doi/10.1145/3764912.3770821",
     "suffix": ", exploring the future of uncertainty in GeoAI!"
   },
   {
     "date": "Oct 2025",
     "content": "Can we truly trust the explanations provided by AI for spatial data? Our new paper",
     "link_text": "GeoXCP: uncertainty quantification of spatial explanations in explainable AI",
-    "link_url": "#",
+    "link_url": "https://www.tandfonline.com/doi/full/10.1080/13658816.2025.2574900",
     "suffix": " is now available online in International Journal of Geographical Information Science, providing a framework to quantify XAI uncertainty."
   },
   {
     "date": "Sep 2025",
     "content": "Can AI autonomously \"think\" like a geographer to discover new spatial algorithms? Excited to share our preprint",
     "link_text": "GeoEvolve: Automating Geospatial Model Discovery via Multi-Agent Large Language Models",
-    "link_url": "#",
+    "link_url": "https://arxiv.org/abs/2509.21593",
     "suffix": ", a framework that couples evolutionary search with domain knowledge to automatically refine classical geospatial models like Kriging and GWR!"
   },
   {
     "date": "Jul 2025",
     "content": "Looking for a model-agnostic way to measure the reliability of spatial predictions? We are excited to announce that",
     "link_text": "GeoConformal prediction: a model-agnostic framework of measuring the uncertainty of spatial prediction",
-    "link_url": "#",
+    "link_url": "https://www.tandfonline.com/doi/full/10.1080/24694452.2025.2516091",
     "suffix": " is now published in Annals of the American Association of Geographers."
   }
 ]
